@@ -27,3 +27,5 @@ temperature = 0.3
 )
   st.write(response.choices[0].message.content)
 st.caption("Powered by GitHub and Streamlit")
+age = st.slider("How old are you?", min_value=0, max_value=130, value=25, step=1)
+st.write("You are", age, "years old.")
